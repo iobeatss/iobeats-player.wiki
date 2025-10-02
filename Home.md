@@ -6,10 +6,10 @@ This space centralizes all documentation about the **IO Beats Player**, its feat
 ---
 
 ## 📑 Sections
-- [💻 Installation & Setup](./Installation)
-- [🎵 Features Overview](./Features)
+- [💻 Installation & Setup](./Installation-&-Setup)
+- [🎵 Features Overview](./Features-Overview)
 - [🔗 Web3 Integration](./Web3-Integration)
 - [🛠️ Architecture](./Architecture)
-- [📦 Releases & Changelog](./Releases)
+- [📦 Releases & Changelog](./Releases-&-Changelog)
 - [🛣️ Roadmap](./Roadmap)
 
